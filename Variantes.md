@@ -14,7 +14,7 @@ Extensiones y variantes posibles:
 
 * **Gabinete**: en la versión actual la batería queda afuera del medidor, conectada por un cable. Esto puede resultar un tanto incómodo si uno transporta mucho el medidor. Se podría rediseñar el gabinete para meter adentro o sujetar por fuera la batería.
 
-* **Sensor**: hay sensores NDIR más económicos, ver lista de proyectos parecidos.
+* **Sensor**: hay sensores NDIR más económicos, ver lista de [medidores parecidos](https://github.com/droyktton/medidorCO2#medidores-parecidos).
 
 * **Sensores NDIR en Argentina**: son difíciles de conseguir, y para peor, circulan a la venta unos defectuosos. Sería genial que haya un canal de importación masiva de sensores con reducción de impuestos para poder armar muchos más medidores, del estilo ROECYT a través de instituciones, y que se puedan repartir a constructores. Sería bueno que cada escuela, cada lugar de trabajo, cada lugar de atención al público, cada transporte, cada negocio, cada restaurant, cervecería o café, etc, disponga de uno para mostrarle a la gente que ocupa cada interior que en ese lugar se cuida la calidad del aire. Una inversión útil más allá de la pandemia, para la salud en general.
  
