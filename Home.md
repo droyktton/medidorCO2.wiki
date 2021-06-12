@@ -1,5 +1,6 @@
 Welcome to the medidorCO2 wiki!
-¡Bienvenides a la wiki del medidor de CO2!
+¡Bienvenidos a la wiki del medidorCO2!
+Bienvenues a la wiki du medidorCO2!
 
 Está en construcción, y siempre lo estará, pero la idea es ir volcando ideas sobre: 
 
